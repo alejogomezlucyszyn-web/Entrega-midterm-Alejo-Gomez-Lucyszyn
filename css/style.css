@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+/*generales*/
+h4 {
+  margin-bottom: 10%;
+}
+
+p {
+  margin-top: 5%;
+}
+
+body {
+  background-color: rgb(166, 205, 208);
+}
+
+main {
+  width: 83.3%;
+  margin: 0 auto;
+}
+
+/*header*/
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 3% 3%;
+  text-decoration: underline;
+}
+
+header a {
+  background-color: rgb(124, 177, 206);
+  display: inline-block;
+  color: black;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 5px;
+  padding: 10px 20px;
+  text-transform: uppercase;
+}
+
+/*imagen centro*/
+#imagen-centro {
+  margin: 5% 0;
+}
+
+#imagen-centro img {
+  display: block;
+  width: 100%;
+}
+
+#textosolo {
+  margin-bottom: 5%;
+}
+
+/*6 imágenes*/
+section img {
+  width: 90%;
+  border: 3px solid #3a2405;
+  margin-top: 10%;
+}
+
+#cajita {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.estilos {
+  width: 33.3%;
+}
+
+/*imagen + contacto*/
+#contenedor-general {
+  display: flex;
+  align-items: center;
+  margin: 10% 0 5%;
+}
+
+#contenedor-general .caja-izq a {
+  display: inline-block;
+  background-color: white;
+  color: black;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 5px;
+  padding: 10px 20px;
+  margin-top: 10px;
+}
+
+.caja-izq {
+  width: 50%;
+  margin-right: 5%;
+}
+
+.caja-der {
+  width: 45%;
+}
+
+.caja-der img {
+  border: 3px solid #52422c;
+  border-radius: 5%;
+  display: block;
+  box-shadow: 0 8px 20px rgb(0, 0, 0);
+}
+
+/*3 columnas*/
+.caja-principal {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin: 10% auto;
+}
+
+.caja-izquierda {
+  width: 55%;
+}
+
+.caja-derecha {
+  display: flex;
+  justify-content: space-between;
+  width: 50%;
+}
+
+.subcaja {
+  width: 45%;
+}
+
+/*footer*/
+footer {
+  background-color: rgb(83, 80, 75);
+  width: 100%;
+  height: 100px;
+  margin-top: 25px;
+}
+
+/*los 2 media*/
+@media (max-width: 992px) {
+  #cajita {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  #cajita .estilos {
+    width: 50%;
+  }
+  #cajita .estilos img {
+    width: 80%;
+  }
+}
+@media (max-width: 768px) {
+  #cajita .estilos {
+    width: 100%;
+  }
+  #cajita .estilos img {
+    width: 80%;
+  }
+}
